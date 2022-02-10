@@ -11,10 +11,3 @@ Backend: Node
 Database: Firebase (better for real-time data, more flexible structure)
 CI/CD pipelines: GitHub
 Host: GitHub
-
-
-# Analysis Diagrams
-
-## Use Case Diagram
-
-# Designs
